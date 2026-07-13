@@ -12,7 +12,7 @@ A REST API for managing users, notices, and events, built with Node.js, Express,
 1. Clone the repository:
    ```bash
    git clone https://github.com/developer-4115/Campus-API.git
-   cd Campus API
+   cd Campus-API
    ```
 2. Install dependencies:
    ```bash
